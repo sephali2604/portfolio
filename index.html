@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sephali | Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style02.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <div class="pro">
+        <img src="profile.jpg" alt="profile" class="profile">
+        <h2 class="logo"> Sephali</h2>
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="modeBtn">🌙</button></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <h1>Hi, I’m <span>Sephali Chandrakar</span></h1>
+    <p>Aspiring Web Developer | BSc Computer Science Student</p>
+    <p>I build responsive and user-friendly websites using HTML, CSS & JavaScript(Basic).</p>
+    <div class="flbtn">
+    <a href="#projects" class="btn">View Projects</a>
+    <a href="https://github.com/sephali2604" target="_blank" class="btn">Git-hub</a>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a final-year BSc Computer Science student (2026) with a strong interest in web development.
+        I enjoy creating clean, responsive websites and learning modern front-end technologies.
+        Currently improving my JavaScript skills by building real-world projects like login systems and payment pages.
+        Looking for internship or entry-level opportunities to grow as a web developer.
+    </p>
+</section>
+
+<!-- Skills -->
+<section class="skills" id="skills">
+    <h2>Technical-Skills</h2>
+    <div class="skill-box">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Responsive Design</span>
+        <span>Git & GitHub</span>
+        <span>VS Code</span>
+    </div>
+</section>
+
+<section class="skills" id="skills2">
+    <h2>Soft-Skills</h2>
+    <div class="skill-box">
+        <span>Problem-Solving</span>
+        <span>Quick learner</span>
+        <span>Time management</span>
+        <span>Team collaboration</span>
+        <span>Leadership</span>
+    </div>
+</section>
+
+<!-- Projects -->
+<section class="projects" id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>Login & Signup System</h3>
+        <ul>
+           <li> Designed a responsive login and signup interface using HTML & CSS </li>
+            <li> Added form validation using JavaScript </li>
+<li> Focused on clean UI and user experience </li>
+<li> Learned form handling and input validation </li> 
+<li>Tech Used: HTML, CSS, JavaScript(Basics)</li>
+<li>Links: <a href="https://sephali2604.github.io/login/">Git-hub</a></li>
+        </ul>
+    </div>
+
+    <div class="project-card">
+        <h3>Student Portfolio Website</h3>
+        <ul>
+            <li> Created a multi-section portfolio website (Home, About, Projects, Contact) </li>
+            <li>Implemented responsive design for mobile and desktop </li>
+            <li> Improved layout structuring and styling skills </li>
+            <li>Tech Used: HTML, CSS</li>
+            <li>Links: <a href="https://sephali2604.github.io/student-portpoilo/">Git-hub</a></li>
+        </ul>
+    </div>
+
+    <div class="project-card">
+        <h3>Payment Page UI</h3>
+        <ul>
+           <li>Designed a secure-looking payment form interface</li> 
+           <li>Used radio buttons for payment method selection</li>
+           <li>Practiced form layout and UI structure</li>
+           <li>Tech-Used: HTML,CSS,JavaScript(Basic)</li>
+           <li>Links: <a href=" https://sephali2604.github.io/pa/">Git-hub</a></li>
+        </ul>
+    </div>
+</section>
+
+     <section class="education" id="education" >
+    <h2>Education</h2>
+    <ul>
+        <li>BSc Computer Science  <br>
+           Buxi Jagabandhu Bidyadhar Autonomous College,Bhubaneswar<br>
+           2023 – 2026 (Pursuing)
+</li>
+    </ul>
+</section>
+
+<section class="certification" id="certification" >
+    <h2>Certifications</h2>
+    <ul>
+        <li>Web Development Course - Udemy
+          <a href="udemy certificate.pdf" target="_blank" class="btn resume-btn">Certificate</a>  
+</li>
+    </ul>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Phone: <a href="tel:8984228919">8984228919</a></p>
+    <p>Email: <a href="mailto:sephalichandrakar59@gmail.com">sephalichandrakar@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/sephali2604"> github.com/sephali2604 </a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/sephali-chandrakar-3664b63a6/">linkedin</a></p>
+</section>
+
+<footer>
+    <p>© 2026 Sephali Chandrakar. All rights reserved.</p>
+</footer>
+
+<script>
+let button = document.getElementById("modeBtn");
+
+button.onclick = function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        button.textContent = "☀️";
+    } else {
+        button.textContent = "🌙";
+    }
+};
+</script>
+
+
+</body>
+</html>
